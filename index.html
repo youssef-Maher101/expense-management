@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>system management</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="sec-1">
+      <form id="form">
+        <h2>Expense management system</h2>
+        <div class="input-group">
+          <label for="expenseName">Expense Name</label>
+          <input type="text" id="expenseName" placeholder="ex: shoping" />
+          <p class="error" id="expenseNameError"></p>
+        </div>
+
+        <div class="input-group">
+          <label for="amount">Amount</label>
+          <input type="text" id="amount" placeholder="ex: 300 Egp" />
+          <p class="error" id="amountError"></p>
+        </div>
+
+        <div class="input-group">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">Select Category</option>
+            <option value="food">Food</option>
+            <option value="transport">Transport</option>
+            <option value="shopping">Shopping</option>
+            <option value="bills">Bills</option>
+            <option value="other">Other</option>
+          </select>
+          <p class="error" id="categoryError"></p>
+        </div>
+
+        <div class="input-group">
+          <label for="description">Description</label>
+          <textarea id="description"></textarea>
+          <p class="error" id="descriptionError"></p>
+        </div>
+
+        <button id="btn">submit</button>
+      </form>
+    </section>
+
+    <section class="sec-2">
+      <div class="expenses-header">
+        <h2>Expenses management</h2>
+        <p>Manage your expenses</p>
+      </div>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="search"
+          placeholder="Search by expense name..."
+        />
+      </div>
+      <div class="controls">
+        <select id="filterCategory">
+          <option value="all">All Categories</option>
+          <option value="food">Food</option>
+          <option value="transport">Transport</option>
+          <option value="shopping">Shopping</option>
+          <option value="bills">Bills</option>
+          <option value="other">Other</option>
+        </select>
+
+        <select id="sortAmount">
+          <option value="default">Sort By Amount</option>
+          <option value="low">Low To High</option>
+          <option value="high">High To Low</option>
+        </select>
+      </div>
+      <div class="statistics">
+        <div>
+          <h3>Total Expenses</h3>
+          <p id="totalExpenses">0</p>
+        </div>
+
+        <div>
+          <h3>Number Of Expenses</h3>
+          <p id="numberExpenses">0</p>
+        </div>
+
+        <div>
+          <h3>Average Expense</h3>
+          <p id="averageExpense">0</p>
+        </div>
+
+        <div>
+          <h3>Highest Expense</h3>
+          <p id="highestExpense">0</p>
+        </div>
+      </div>
+
+      <div id="expensesContainer"></div>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
